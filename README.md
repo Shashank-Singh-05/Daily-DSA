@@ -6,15 +6,22 @@
 
 | Total Problems | Topics |
 |---|---|
-| 3 | 1 |
+| 4 | 2 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [Uncategorized](#uncategorized) (1)
 - [math](#math) (3)
 
 ---
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/D%20-%20Ooowl/solution.java) |
 
 ### math
 

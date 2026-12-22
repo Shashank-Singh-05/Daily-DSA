@@ -6,26 +6,27 @@
 
 | Total Problems | Topics |
 |---|---|
-| 49 | 16 |
+| 56 | 17 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (1)
+- [Uncategorized](#uncategorized) (4)
 - [binary search](#binary-search) (4)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (9)
-- [constructive algorithms](#constructive-algorithms) (5)
-- [dfs and similar](#dfs-and-similar) (1)
-- [dp](#dp) (5)
-- [graphs](#graphs) (1)
-- [greedy](#greedy) (9)
+- [constructive algorithms](#constructive-algorithms) (6)
+- [dfs and similar](#dfs-and-similar) (2)
+- [dp](#dp) (6)
+- [graphs](#graphs) (2)
+- [greedy](#greedy) (11)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (24)
-- [math](#math) (24)
+- [implementation](#implementation) (27)
+- [math](#math) (26)
 - [number theory](#number-theory) (2)
-- [sortings](#sortings) (3)
+- [shortest paths](#shortest-paths) (1)
+- [sortings](#sortings) (4)
 - [strings](#strings) (3)
 - [trees](#trees) (1)
 
@@ -35,7 +36,10 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.java) |
 | 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/D%20-%20Ooowl/solution.java) |
+| 2304E | [One-Step Shuffle](https://codeforces.com/contest/2304/problem/E) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/E%20-%20One-Step%20Shuffle/solution.java) |
+| 2304F1 | [Monkey on Trees (Easy Version)](https://codeforces.com/contest/2304/problem/F1) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/F1%20-%20Monkey%20on%20Trees%20(Easy%20Version)/solution.java) |
 
 ### binary search
 
@@ -77,12 +81,14 @@
 | 1337A | [Ichihime and Triangle](https://codeforces.com/contest/1337/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1337/A%20-%20Ichihime%20and%20Triangle/solution.java) |
 | 1511B | [GCD Length](https://codeforces.com/contest/1511/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1511/B%20-%20GCD%20Length/solution.java) |
 | 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.java) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.java) |
 
 ### dfs and similar
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 115A | [Party](https://codeforces.com/contest/115/problem/A) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/115/A%20-%20Party/solution.java) |
+| 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 
 ### dp
 
@@ -92,6 +98,7 @@
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/894/A%20-%20QAQ/solution.java) |
 | 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.java) |
+| 1501B | [Napoleon Cake](https://codeforces.com/contest/1501/problem/B) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1501/B%20-%20Napoleon%20Cake/solution.java) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.java) |
 
 ### graphs
@@ -99,6 +106,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 115A | [Party](https://codeforces.com/contest/115/problem/A) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/115/A%20-%20Party/solution.java) |
+| 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 
 ### greedy
 
@@ -107,12 +115,14 @@
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 | 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.java) |
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.java) |
+| 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 | 1095C | [Powers Of Two](https://codeforces.com/contest/1095/problem/C) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1095/C%20-%20Powers%20Of%20Two/solution.java) |
 | 1181A | [Chunga-Changa](https://codeforces.com/contest/1181/problem/A) | 1000 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1181/A%20-%20Chunga-Changa/solution.java) |
 | 1342A | [Road To Zero](https://codeforces.com/contest/1342/problem/A) | 1000 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1342/A%20-%20Road%20To%20Zero/solution.java) |
 | 1358A | [Park Lighting](https://codeforces.com/contest/1358/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1358/A%20-%20Park%20Lighting/solution.java) |
 | 1534B | [Histogram Ugliness](https://codeforces.com/contest/1534/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/B%20-%20Histogram%20Ugliness/solution.java) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.java) |
+| 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.java) |
 
 ### hashing
 
@@ -135,6 +145,7 @@
 | 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.java) |
 | 510A | [Fox And Snake](https://codeforces.com/contest/510/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/510/A%20-%20Fox%20And%20Snake/solution.java) |
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.java) |
+| 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 | 670D1 | [Magic Powder - 1](https://codeforces.com/contest/670/problem/D1) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/670/D1%20-%20Magic%20Powder%20-%201/solution.java) |
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.java) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.java) |
@@ -144,10 +155,12 @@
 | 1352A | [Sum of Round Numbers](https://codeforces.com/contest/1352/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1352/A%20-%20Sum%20of%20Round%20Numbers/solution.java) |
 | 1355A | [Sequence with Digits](https://codeforces.com/contest/1355/problem/A) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1355/A%20-%20Sequence%20with%20Digits/solution.java) |
 | 1426A | [Floor Number](https://codeforces.com/contest/1426/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1426/A%20-%20Floor%20Number/solution.java) |
+| 1501B | [Napoleon Cake](https://codeforces.com/contest/1501/problem/B) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1501/B%20-%20Napoleon%20Cake/solution.java) |
 | 1534B | [Histogram Ugliness](https://codeforces.com/contest/1534/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/B%20-%20Histogram%20Ugliness/solution.java) |
 | 1808A | [Lucky Numbers](https://codeforces.com/contest/1808/problem/A) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1808/A%20-%20Lucky%20Numbers/solution.java) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
+| 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.java) |
 
 ### math
 
@@ -156,6 +169,7 @@
 | 151A | [Soft Drinking](https://codeforces.com/contest/151/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/151/A%20-%20Soft%20Drinking/solution.java) |
 | 185A | [Plant](https://codeforces.com/contest/185/problem/A) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/185/A%20-%20Plant/solution.java) |
 | 287B | [Pipeline](https://codeforces.com/contest/287/problem/B) | 1700 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/287/B%20-%20Pipeline/solution.java) |
+| 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/617/A%20-%20Elephant/solution.java) |
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.java) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.java) |
@@ -177,6 +191,7 @@
 | 1534B | [Histogram Ugliness](https://codeforces.com/contest/1534/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/B%20-%20Histogram%20Ugliness/solution.java) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.java) |
 
 ### number theory
 
@@ -185,12 +200,19 @@
 | 264B | [Good Sequences](https://codeforces.com/contest/264/problem/B) | 1500 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/264/B%20-%20Good%20Sequences/solution.java) |
 | 1511B | [GCD Length](https://codeforces.com/contest/1511/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1511/B%20-%20GCD%20Length/solution.java) |
 
+### shortest paths
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
+
 ### sortings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.java) |
+| 1501B | [Napoleon Cake](https://codeforces.com/contest/1501/problem/B) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1501/B%20-%20Napoleon%20Cake/solution.java) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
 
 ### strings

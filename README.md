@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 57 | 18 |
+| 58 | 18 |
 
 ---
 
@@ -15,15 +15,15 @@
 - [Uncategorized](#uncategorized) (4)
 - [binary search](#binary-search) (4)
 - [bitmasks](#bitmasks) (3)
-- [brute force](#brute-force) (9)
+- [brute force](#brute-force) (10)
 - [constructive algorithms](#constructive-algorithms) (6)
 - [data structures](#data-structures) (1)
 - [dfs and similar](#dfs-and-similar) (2)
-- [dp](#dp) (6)
+- [dp](#dp) (7)
 - [graphs](#graphs) (2)
 - [greedy](#greedy) (12)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (28)
+- [implementation](#implementation) (29)
 - [math](#math) (26)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
@@ -64,6 +64,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 236A | [Boy or Girl](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/236/A%20-%20Boy%20or%20Girl/solution.java) |
+| 327A | [Flipping Game](https://codeforces.com/contest/327/problem/A) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/327/A%20-%20Flipping%20Game/solution.java) |
 | 371C | [Hamburgers](https://codeforces.com/contest/371/problem/C) | 1600 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/371/C%20-%20Hamburgers/solution.java) |
 | 670D1 | [Magic Powder - 1](https://codeforces.com/contest/670/problem/D1) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/670/D1%20-%20Magic%20Powder%20-%201/solution.java) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.java) |
@@ -103,6 +104,7 @@
 |---|---------|------------|----------|
 | 264B | [Good Sequences](https://codeforces.com/contest/264/problem/B) | 1500 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/264/B%20-%20Good%20Sequences/solution.java) |
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
+| 327A | [Flipping Game](https://codeforces.com/contest/327/problem/A) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/327/A%20-%20Flipping%20Game/solution.java) |
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/894/A%20-%20QAQ/solution.java) |
 | 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.java) |
 | 1501B | [Napoleon Cake](https://codeforces.com/contest/1501/problem/B) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1501/B%20-%20Napoleon%20Cake/solution.java) |
@@ -149,6 +151,7 @@
 | 263A | [Beautiful Matrix](https://codeforces.com/contest/263/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/263/A%20-%20Beautiful%20Matrix/solution.java) |
 | 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.java) |
 | 313B | [Ilya and Queries](https://codeforces.com/contest/313/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/313/B%20-%20Ilya%20and%20Queries/solution.java) |
+| 327A | [Flipping Game](https://codeforces.com/contest/327/problem/A) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/327/A%20-%20Flipping%20Game/solution.java) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 | 343B | [Alternating Current](https://codeforces.com/contest/343/problem/B) | 1600 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/343/B%20-%20Alternating%20Current/solution.java) |
 | 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.java) |

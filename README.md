@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 62 | 18 |
+| 63 | 18 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (7)
+- [Uncategorized](#uncategorized) (8)
 - [binary search](#binary-search) (4)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (10)
@@ -37,6 +37,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2300A | [Blue Candies Only](https://codeforces.com/contest/2300/problem/A) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2300/A%20-%20Blue%20Candies%20Only/solution.java) |
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.java) |
 | 2300C | [Between Neighbors](https://codeforces.com/contest/2300/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2300/C%20-%20Between%20Neighbors/solution.java) |
 | 2300D | [As for Me, I Like Myself Very Much](https://codeforces.com/contest/2300/problem/D) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2300/D%20-%20As%20for%20Me%2C%20I%20Like%20Myself%20Very%20Much/solution.java) |

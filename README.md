@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 60 | 18 |
+| 61 | 18 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (5)
+- [Uncategorized](#uncategorized) (6)
 - [binary search](#binary-search) (4)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (10)
@@ -38,6 +38,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2300B | [Fish Love Bottle](https://codeforces.com/contest/2300/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2300/B%20-%20Fish%20Love%20Bottle/solution.java) |
+| 2300C | [Between Neighbors](https://codeforces.com/contest/2300/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2300/C%20-%20Between%20Neighbors/solution.java) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.java) |
 | 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/D%20-%20Ooowl/solution.java) |
 | 2304E | [One-Step Shuffle](https://codeforces.com/contest/2304/problem/E) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/E%20-%20One-Step%20Shuffle/solution.java) |

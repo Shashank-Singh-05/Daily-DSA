@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 63 | 18 |
+| 64 | 18 |
 
 ---
 
@@ -16,7 +16,7 @@
 - [binary search](#binary-search) (4)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (10)
-- [constructive algorithms](#constructive-algorithms) (6)
+- [constructive algorithms](#constructive-algorithms) (7)
 - [data structures](#data-structures) (1)
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (7)
@@ -24,7 +24,7 @@
 - [greedy](#greedy) (12)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (30)
-- [math](#math) (26)
+- [math](#math) (27)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (4)
@@ -83,6 +83,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.java) |
+| 1038B | [Non-Coprime Partition](https://codeforces.com/contest/1038/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1038/B%20-%20Non-Coprime%20Partition/solution.java) |
 | 1266B | [Dice Tower](https://codeforces.com/contest/1266/problem/B) | 1000 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1266/B%20-%20Dice%20Tower/solution.java) |
 | 1337A | [Ichihime and Triangle](https://codeforces.com/contest/1337/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1337/A%20-%20Ichihime%20and%20Triangle/solution.java) |
 | 1511B | [GCD Length](https://codeforces.com/contest/1511/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1511/B%20-%20GCD%20Length/solution.java) |
@@ -190,6 +191,7 @@
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/617/A%20-%20Elephant/solution.java) |
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.java) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.java) |
+| 1038B | [Non-Coprime Partition](https://codeforces.com/contest/1038/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1038/B%20-%20Non-Coprime%20Partition/solution.java) |
 | 1181A | [Chunga-Changa](https://codeforces.com/contest/1181/problem/A) | 1000 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1181/A%20-%20Chunga-Changa/solution.java) |
 | 1266B | [Dice Tower](https://codeforces.com/contest/1266/problem/B) | 1000 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1266/B%20-%20Dice%20Tower/solution.java) |
 | 1294A | [Collecting Coins](https://codeforces.com/contest/1294/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1294/A%20-%20Collecting%20Coins/solution.java) |

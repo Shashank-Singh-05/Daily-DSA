@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 64 | 18 |
+| 65 | 20 |
 
 ---
 
@@ -16,15 +16,17 @@
 - [binary search](#binary-search) (4)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (10)
+- [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (7)
 - [data structures](#data-structures) (1)
 - [dfs and similar](#dfs-and-similar) (2)
-- [dp](#dp) (7)
-- [graphs](#graphs) (2)
+- [dp](#dp) (8)
+- [dsu](#dsu) (1)
+- [graphs](#graphs) (3)
 - [greedy](#greedy) (12)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (30)
-- [math](#math) (27)
+- [math](#math) (28)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (4)
@@ -78,6 +80,12 @@
 | 1355A | [Sequence with Digits](https://codeforces.com/contest/1355/problem/A) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1355/A%20-%20Sequence%20with%20Digits/solution.java) |
 | 1808A | [Lucky Numbers](https://codeforces.com/contest/1808/problem/A) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1808/A%20-%20Lucky%20Numbers/solution.java) |
 
+### combinatorics
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1534C | [Little Alawn's Puzzle](https://codeforces.com/contest/1534/problem/C) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/C%20-%20Little%20Alawn's%20Puzzle/solution.java) |
+
 ### constructive algorithms
 
 | # | Problem | Difficulty | Solution |
@@ -113,7 +121,14 @@
 | 894A | [QAQ](https://codeforces.com/contest/894/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/894/A%20-%20QAQ/solution.java) |
 | 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.java) |
 | 1501B | [Napoleon Cake](https://codeforces.com/contest/1501/problem/B) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1501/B%20-%20Napoleon%20Cake/solution.java) |
+| 1534C | [Little Alawn's Puzzle](https://codeforces.com/contest/1534/problem/C) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/C%20-%20Little%20Alawn's%20Puzzle/solution.java) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.java) |
+
+### dsu
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1534C | [Little Alawn's Puzzle](https://codeforces.com/contest/1534/problem/C) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/C%20-%20Little%20Alawn's%20Puzzle/solution.java) |
 
 ### graphs
 
@@ -121,6 +136,7 @@
 |---|---------|------------|----------|
 | 115A | [Party](https://codeforces.com/contest/115/problem/A) | 900 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/115/A%20-%20Party/solution.java) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
+| 1534C | [Little Alawn's Puzzle](https://codeforces.com/contest/1534/problem/C) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/C%20-%20Little%20Alawn's%20Puzzle/solution.java) |
 
 ### greedy
 
@@ -208,6 +224,7 @@
 | 1426A | [Floor Number](https://codeforces.com/contest/1426/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1426/A%20-%20Floor%20Number/solution.java) |
 | 1511B | [GCD Length](https://codeforces.com/contest/1511/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1511/B%20-%20GCD%20Length/solution.java) |
 | 1534B | [Histogram Ugliness](https://codeforces.com/contest/1534/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/B%20-%20Histogram%20Ugliness/solution.java) |
+| 1534C | [Little Alawn's Puzzle](https://codeforces.com/contest/1534/problem/C) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/C%20-%20Little%20Alawn's%20Puzzle/solution.java) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.java) |

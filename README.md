@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 67 | 20 |
+| 68 | 20 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (10)
+- [Uncategorized](#uncategorized) (11)
 - [binary search](#binary-search) (4)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (10)
@@ -45,6 +45,7 @@
 | 2300D | [As for Me, I Like Myself Very Much](https://codeforces.com/contest/2300/problem/D) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2300/D%20-%20As%20for%20Me%2C%20I%20Like%20Myself%20Very%20Much/solution.java) |
 | 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.java) |
 | 2301C | [Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2301/C%20-%20Learning%20Bitwise%20Operations/solution.java) |
+| 2301D | [Blackboards](https://codeforces.com/contest/2301/problem/D) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2301/D%20-%20Blackboards/solution.java) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.java) |
 | 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/D%20-%20Ooowl/solution.java) |
 | 2304E | [One-Step Shuffle](https://codeforces.com/contest/2304/problem/E) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/E%20-%20One-Step%20Shuffle/solution.java) |

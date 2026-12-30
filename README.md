@@ -6,17 +6,17 @@
 
 | Total Problems | Topics |
 |---|---|
-| 69 | 20 |
+| 70 | 20 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (12)
-- [binary search](#binary-search) (4)
+- [binary search](#binary-search) (5)
 - [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (10)
-- [combinatorics](#combinatorics) (1)
+- [combinatorics](#combinatorics) (2)
 - [constructive algorithms](#constructive-algorithms) (7)
 - [data structures](#data-structures) (1)
 - [dfs and similar](#dfs-and-similar) (2)
@@ -26,7 +26,7 @@
 - [greedy](#greedy) (12)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (30)
-- [math](#math) (28)
+- [math](#math) (29)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (4)
@@ -59,6 +59,7 @@
 | 287B | [Pipeline](https://codeforces.com/contest/287/problem/B) | 1700 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/287/B%20-%20Pipeline/solution.java) |
 | 371C | [Hamburgers](https://codeforces.com/contest/371/problem/C) | 1600 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/371/C%20-%20Hamburgers/solution.java) |
 | 670D1 | [Magic Powder - 1](https://codeforces.com/contest/670/problem/D1) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/670/D1%20-%20Magic%20Powder%20-%201/solution.java) |
+| 689C | [Mike and Chocolate Thieves](https://codeforces.com/contest/689/problem/C) | 1700 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/689/C%20-%20Mike%20and%20Chocolate%20Thieves/solution.java) |
 | 1613C | [Poisoned Dagger](https://codeforces.com/contest/1613/problem/C) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1613/C%20-%20Poisoned%20Dagger/solution.java) |
 
 ### bitmasks
@@ -88,6 +89,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 689C | [Mike and Chocolate Thieves](https://codeforces.com/contest/689/problem/C) | 1700 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/689/C%20-%20Mike%20and%20Chocolate%20Thieves/solution.java) |
 | 1534C | [Little Alawn's Puzzle](https://codeforces.com/contest/1534/problem/C) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/C%20-%20Little%20Alawn's%20Puzzle/solution.java) |
 
 ### constructive algorithms
@@ -209,6 +211,7 @@
 | 287B | [Pipeline](https://codeforces.com/contest/287/problem/B) | 1700 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/287/B%20-%20Pipeline/solution.java) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/617/A%20-%20Elephant/solution.java) |
+| 689C | [Mike and Chocolate Thieves](https://codeforces.com/contest/689/problem/C) | 1700 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/689/C%20-%20Mike%20and%20Chocolate%20Thieves/solution.java) |
 | 723A | [The New Year: Meeting Friends](https://codeforces.com/contest/723/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/723/A%20-%20The%20New%20Year%3A%20Meeting%20Friends/solution.java) |
 | 732A | [Buy a Shovel](https://codeforces.com/contest/732/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/732/A%20-%20Buy%20a%20Shovel/solution.java) |
 | 1038B | [Non-Coprime Partition](https://codeforces.com/contest/1038/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1038/B%20-%20Non-Coprime%20Partition/solution.java) |

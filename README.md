@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 70 | 20 |
+| 71 | 20 |
 
 ---
 
@@ -25,8 +25,8 @@
 - [graphs](#graphs) (3)
 - [greedy](#greedy) (12)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (30)
-- [math](#math) (29)
+- [implementation](#implementation) (31)
+- [math](#math) (30)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (4)
@@ -181,6 +181,7 @@
 | 327A | [Flipping Game](https://codeforces.com/contest/327/problem/A) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/327/A%20-%20Flipping%20Game/solution.java) |
 | 339A | [Helpful Maths](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/339/A%20-%20Helpful%20Maths/solution.java) |
 | 343B | [Alternating Current](https://codeforces.com/contest/343/problem/B) | 1600 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/343/B%20-%20Alternating%20Current/solution.java) |
+| 476A | [Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/476/A%20-%20Dreamoon%20and%20Stairs/solution.java) |
 | 486B | [OR in Matrix](https://codeforces.com/contest/486/problem/B) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/486/B%20-%20OR%20in%20Matrix/solution.java) |
 | 510A | [Fox And Snake](https://codeforces.com/contest/510/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/510/A%20-%20Fox%20And%20Snake/solution.java) |
 | 514A | [Chewbaсca and Number](https://codeforces.com/contest/514/problem/A) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/514/A%20-%20Chewba%D1%81ca%20and%20Number/solution.java) |
@@ -209,6 +210,7 @@
 | 151A | [Soft Drinking](https://codeforces.com/contest/151/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/151/A%20-%20Soft%20Drinking/solution.java) |
 | 185A | [Plant](https://codeforces.com/contest/185/problem/A) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/185/A%20-%20Plant/solution.java) |
 | 287B | [Pipeline](https://codeforces.com/contest/287/problem/B) | 1700 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/287/B%20-%20Pipeline/solution.java) |
+| 476A | [Dreamoon and Stairs](https://codeforces.com/contest/476/problem/A) | 1000 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/476/A%20-%20Dreamoon%20and%20Stairs/solution.java) |
 | 520B | [Two Buttons](https://codeforces.com/contest/520/problem/B) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/520/B%20-%20Two%20Buttons/solution.java) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/617/A%20-%20Elephant/solution.java) |
 | 689C | [Mike and Chocolate Thieves](https://codeforces.com/contest/689/problem/C) | 1700 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/689/C%20-%20Mike%20and%20Chocolate%20Thieves/solution.java) |

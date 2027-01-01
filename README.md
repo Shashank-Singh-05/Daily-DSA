@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 71 | 20 |
+| 72 | 20 |
 
 ---
 
@@ -14,7 +14,7 @@
 
 - [Uncategorized](#uncategorized) (12)
 - [binary search](#binary-search) (5)
-- [bitmasks](#bitmasks) (3)
+- [bitmasks](#bitmasks) (4)
 - [brute force](#brute-force) (10)
 - [combinatorics](#combinatorics) (2)
 - [constructive algorithms](#constructive-algorithms) (7)
@@ -26,7 +26,7 @@
 - [greedy](#greedy) (12)
 - [hashing](#hashing) (1)
 - [implementation](#implementation) (31)
-- [math](#math) (30)
+- [math](#math) (31)
 - [number theory](#number-theory) (2)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (4)
@@ -68,6 +68,7 @@
 |---|---------|------------|----------|
 | 1095C | [Powers Of Two](https://codeforces.com/contest/1095/problem/C) | 1400 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1095/C%20-%20Powers%20Of%20Two/solution.java) |
 | 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.java) |
+| 1594B | [Special Numbers](https://codeforces.com/contest/1594/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1594/B%20-%20Special%20Numbers/solution.java) |
 | 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.java) |
 
 ### brute force
@@ -234,6 +235,7 @@
 | 1511B | [GCD Length](https://codeforces.com/contest/1511/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1511/B%20-%20GCD%20Length/solution.java) |
 | 1534B | [Histogram Ugliness](https://codeforces.com/contest/1534/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/B%20-%20Histogram%20Ugliness/solution.java) |
 | 1534C | [Little Alawn's Puzzle](https://codeforces.com/contest/1534/problem/C) | 1300 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1534/C%20-%20Little%20Alawn's%20Puzzle/solution.java) |
+| 1594B | [Special Numbers](https://codeforces.com/contest/1594/problem/B) | 1100 | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/1594/B%20-%20Special%20Numbers/solution.java) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.java) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.java) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [Java 21](https://github.com/Shashank-Singh-05/Daily-DSA/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.java) |
